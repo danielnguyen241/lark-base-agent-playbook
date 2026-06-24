@@ -43,8 +43,9 @@ lark-cli auth status --verify
 - [`docs/03-connect-company-lark-base.md`](docs/03-connect-company-lark-base.md): read tables, fields, views, records.
 - [`docs/04-agent-task-workflow.md`](docs/04-agent-task-workflow.md): task creation/update workflow.
 - [`docs/05-company-larkbase-context.md`](docs/05-company-larkbase-context.md): current company base/table/person mapping.
-- [`docs/06-git-cli-workflow.md`](docs/06-git-cli-workflow.md): commit/push/PR workflow using Git CLI.
-- [`docs/07-troubleshooting.md`](docs/07-troubleshooting.md): common Lark and GitHub issues.
+- [`docs/06-larkbase-training.md`](docs/06-larkbase-training.md): detailed training on how to understand columns, tables, and implementation logic before creating tasks.
+- [`docs/07-git-cli-workflow.md`](docs/07-git-cli-workflow.md): commit/push/PR workflow using Git CLI.
+- [`docs/08-troubleshooting.md`](docs/08-troubleshooting.md): common Lark and GitHub issues.
 - [`templates/`](templates): reusable templates for other workspaces.
 - [`examples/`](examples): example table workflows.
 
@@ -73,4 +74,3 @@ lark-cli base +record-share-link-create \
   --record-ids <record_id> \
   --as user
 ```
-

@@ -66,6 +66,7 @@ Use the exact option returned by `field-list`, including trailing spaces.
 - Common types: `Onpage SEO`, `Social Media`, `Backlink`, `Offpage SEO`, `Email`, `Other`.
 - Use `URL Report` only for real report links.
 - Use `Note` for instructions.
+- Ignore accidental/rubbish select options if they appear, such as date-looking options or person names inside `Website`/`Type`. Use the intended options above.
 
 ### Social Media Plan
 
@@ -74,6 +75,7 @@ Use the exact option returned by `field-list`, including trailing spaces.
 - Types: `Short videos`, `Carousel`, `Single Photo`.
 - Use `Ref` for brief/reference text when it is plain text.
 - Do not put long briefs into URL fields.
+- `P.I.C Design` is the person making the asset. `Main P.I.C` is the owner/client lead.
 
 ### Email Marketing
 
@@ -81,3 +83,4 @@ Use the exact option returned by `field-list`, including trailing spaces.
 - Default status: `Pending...`.
 - Channel: `Email Marketing`.
 - Segment can be used when available, for example `Lawyer`.
+- `Goal` is the brief. `URL Report` stays blank until there is a real doc/design/report link.
