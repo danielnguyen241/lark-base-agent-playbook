@@ -1,0 +1,13 @@
+.env
+.env.*
+*.local.md
+*.local.json
+*.local.yaml
+*.local.yml
+*auth-qr*.png
+*secret*
+*token*
+exports/
+tmp/
+.DS_Store
+node_modules/
